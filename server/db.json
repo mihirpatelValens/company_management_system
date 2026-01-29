@@ -1,0 +1,749 @@
+{
+  "departments": [
+    {
+      "id": "1",
+      "name": "Engineering",
+      "description": "Software development and infrastructure",
+      "location": "Building A, Floor 3",
+      "budget": 800000,
+      "establishedDate": "2020-01-15",
+      "managerId": "6118",
+      "totalEmployees": 6,
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "Human Resources",
+      "description": "Talent acquisition and employee relations",
+      "location": "Building B, Floor 1",
+      "budget": 200000,
+      "establishedDate": "2020-02-10",
+      "managerId": "6125",
+      "totalEmployees": 3,
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Marketing",
+      "description": "Brand growth and digital advertising",
+      "location": "Building A, Floor 2",
+      "budget": 450000,
+      "establishedDate": "2020-05-20",
+      "managerId": "6132",
+      "totalEmployees": 4,
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "name": "Sales",
+      "description": "Revenue generation and client relations",
+      "location": "Building C, Floor 5",
+      "budget": 600000,
+      "establishedDate": "2021-01-12",
+      "managerId": "6140",
+      "totalEmployees": 5,
+      "status": "inActive"
+    },
+    {
+      "id": "5",
+      "name": "Finance",
+      "description": "Accounting and fiscal planning",
+      "location": "Building B, Floor 4",
+      "budget": "350000",
+      "establishedDate": "2019-11-01",
+      "managerId": "6145",
+      "totalEmployees": 3,
+      "status": "underReview"
+    },
+    {
+      "id": "6",
+      "name": "Design",
+      "description": "UI/UX and creative assets",
+      "location": "Building A, Floor 2",
+      "budget": 250000,
+      "establishedDate": "2021-06-30",
+      "managerId": "6150",
+      "totalEmployees": 3,
+      "status": "active"
+    },
+    {
+      "id": "7",
+      "name": "Legal",
+      "description": "Corporate law and compliance",
+      "location": "Building B, Floor 2",
+      "budget": 150000,
+      "establishedDate": "2022-03-15",
+      "managerId": "6155",
+      "totalEmployees": 2,
+      "status": "inActive"
+    },
+    {
+      "id": "8",
+      "name": "Customer Support",
+      "description": "Client success and troubleshooting",
+      "location": "Building C, Floor 1",
+      "budget": 200000,
+      "establishedDate": "2020-08-10",
+      "managerId": "6160",
+      "totalEmployees": 4,
+      "status": "active"
+    },
+    {
+      "id": "7558",
+      "name": "Placement",
+      "description": "Hello World",
+      "location": "Building A, Floor 2",
+      "budget": "360000",
+      "establishedDate": "2026-01-21",
+      "managerId": "877",
+      "totalEmployees": 4,
+      "status": "active"
+    }
+  ],
+  "employees": [
+    {
+      "id": "6118",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@company.com",
+      "phone": "1324679963",
+      "departmentId": "1",
+      "position": "Senior Software Engineer",
+      "status": "active",
+      "salary": 120000,
+      "hireDate": "2021-03-15",
+      "skills": [
+        "React",
+        "Node.js",
+        "TypeScript"
+      ],
+      "address": {
+        "street": "123 Tech St",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94107"
+      }
+    },
+    {
+      "id": "6119",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@company.com",
+      "phone": "1324679964",
+      "departmentId": "1",
+      "position": "Frontend Developer",
+      "status": "active",
+      "salary": 95000,
+      "hireDate": "2021-06-20",
+      "skills": [
+        "Vue.js",
+        "CSS",
+        "HTML"
+      ],
+      "address": {
+        "street": "456 Oak Ave",
+        "city": "Oakland",
+        "state": "CA",
+        "zipCode": "94612"
+      }
+    },
+    {
+      "id": "6120",
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "email": "alice.j@company.com",
+      "phone": "1324679965",
+      "departmentId": "1",
+      "position": "Backend Developer",
+      "status": "on-leave",
+      "salary": 105000,
+      "hireDate": "2022-01-10",
+      "skills": [
+        "Python",
+        "Django",
+        "PostgreSQL"
+      ],
+      "address": {
+        "street": "789 Pine Rd",
+        "city": "San Jose",
+        "state": "CA",
+        "zipCode": "95112"
+      }
+    },
+    {
+      "id": "6121",
+      "firstName": "Bob",
+      "lastName": "Brown",
+      "email": "bob.b@company.com",
+      "phone": "1324679966",
+      "departmentId": "1",
+      "position": "DevOps Engineer",
+      "status": "active",
+      "salary": 115000,
+      "hireDate": "2020-11-05",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ],
+      "address": {
+        "street": "321 Maple Dr",
+        "city": "Fremont",
+        "state": "CA",
+        "zipCode": "94536"
+      }
+    },
+    {
+      "id": "6122",
+      "firstName": "Charlie",
+      "lastName": "Davis",
+      "email": "charlie.d@company.com",
+      "phone": "1324679967",
+      "departmentId": "1",
+      "position": "QA Engineer",
+      "status": "under-review",
+      "salary": 85000,
+      "hireDate": "2023-02-15",
+      "skills": [
+        "Selenium",
+        "Jest",
+        "Cypress"
+      ],
+      "address": {
+        "street": "654 Elm St",
+        "city": "Berkeley",
+        "state": "CA",
+        "zipCode": "94704"
+      }
+    },
+    {
+      "id": "6123",
+      "firstName": "Diana",
+      "lastName": "Prince",
+      "email": "diana.p@company.com",
+      "phone": "1324679968",
+      "departmentId": "1",
+      "position": "Software Architect",
+      "status": "active",
+      "salary": 150000,
+      "hireDate": "2019-05-12",
+      "skills": [
+        "Microservices",
+        "System Design"
+      ],
+      "address": {
+        "street": "987 Cedar Ln",
+        "city": "Palo Alto",
+        "state": "CA",
+        "zipCode": "94301"
+      }
+    },
+    {
+      "id": "6124",
+      "firstName": "Edward",
+      "lastName": "Norton",
+      "email": "edward.n@company.com",
+      "phone": "1324679969",
+      "departmentId": "2",
+      "position": "HR Specialist",
+      "status": "active",
+      "salary": 70000,
+      "hireDate": "2021-08-22",
+      "skills": [
+        "Recruiting",
+        "Payroll"
+      ],
+      "address": {
+        "street": "159 Birch Ct",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94105"
+      }
+    },
+    {
+      "id": "6125",
+      "firstName": "Fiona",
+      "lastName": "Gallagher",
+      "email": "fiona.g@company.com",
+      "phone": "1324679970",
+      "departmentId": "2",
+      "position": "HR Manager",
+      "status": "active",
+      "salary": 90000,
+      "hireDate": "2020-03-01",
+      "skills": [
+        "Management",
+        "Strategy"
+      ],
+      "address": {
+        "street": "753 Walnut St",
+        "city": "San Mateo",
+        "state": "CA",
+        "zipCode": "94402"
+      }
+    },
+    {
+      "id": "6126",
+      "firstName": "George",
+      "lastName": "Miller",
+      "email": "george.m@company.com",
+      "phone": "1324679971",
+      "departmentId": "2",
+      "position": "Recruiter",
+      "status": "on-leave",
+      "salary": 65000,
+      "hireDate": "2022-09-14",
+      "skills": [
+        "Sourcing",
+        "LinkedIn"
+      ],
+      "address": {
+        "street": "852 Cherry Blvd",
+        "city": "Burlingame",
+        "state": "CA",
+        "zipCode": "94010"
+      }
+    },
+    {
+      "id": "6127",
+      "firstName": "Hannah",
+      "lastName": "Abbott",
+      "email": "hannah.a@company.com",
+      "phone": "1324679972",
+      "departmentId": "3",
+      "position": "Marketing Lead",
+      "status": "active",
+      "salary": 110000,
+      "hireDate": "2020-06-10",
+      "skills": [
+        "SEO",
+        "Analytics"
+      ],
+      "address": {
+        "street": "963 Spruce St",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94102"
+      }
+    },
+    {
+      "id": "6128",
+      "firstName": "Ian",
+      "lastName": "Wright",
+      "email": "ian.w@company.com",
+      "phone": "1324679973",
+      "departmentId": "3",
+      "position": "Content Strategist",
+      "status": "active",
+      "salary": 80000,
+      "hireDate": "2021-11-30",
+      "skills": [
+        "Copywriting",
+        "Social Media"
+      ],
+      "address": {
+        "street": "147 Redwood Wy",
+        "city": "Mill Valley",
+        "state": "CA",
+        "zipCode": "94941"
+      }
+    },
+    {
+      "id": "6129",
+      "firstName": "Julia",
+      "lastName": "Roberts",
+      "email": "julia.r@company.com",
+      "phone": "1324679974",
+      "departmentId": "3",
+      "position": "SEO Expert",
+      "status": "under-review",
+      "salary": 85000,
+      "hireDate": "2023-01-05",
+      "skills": [
+        "G-Analytics",
+        "Backlinks"
+      ],
+      "address": {
+        "street": "258 Willow Dr",
+        "city": "San Rafael",
+        "state": "CA",
+        "zipCode": "94901"
+      }
+    },
+    {
+      "id": "6130",
+      "firstName": "Kevin",
+      "lastName": "Hart",
+      "email": "kevin.h@company.com",
+      "phone": "1324679975",
+      "departmentId": "3",
+      "position": "Social Media Manager",
+      "status": "active",
+      "salary": 75000,
+      "hireDate": "2022-04-18",
+      "skills": [
+        "Instagram",
+        "Ads"
+      ],
+      "address": {
+        "street": "369 Ash Ave",
+        "city": "Novato",
+        "state": "CA",
+        "zipCode": "94947"
+      }
+    },
+    {
+      "id": "6131",
+      "firstName": "Laura",
+      "lastName": "Palmer",
+      "email": "laura.p@company.com",
+      "phone": "1324679976",
+      "departmentId": "4",
+      "position": "Sales Executive",
+      "status": "active",
+      "salary": 90000,
+      "hireDate": "2021-02-14",
+      "skills": [
+        "Negotiation",
+        "CRM"
+      ],
+      "address": {
+        "street": "123 Twin Peaks",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94114"
+      }
+    },
+    {
+      "id": "6133",
+      "firstName": "Nancy",
+      "lastName": "Drew",
+      "email": "nancy.d@company.com",
+      "phone": "1324679978",
+      "departmentId": "4",
+      "position": "Account Manager",
+      "status": "on-leave",
+      "salary": 85000,
+      "hireDate": "2022-05-10",
+      "skills": [
+        "Retention",
+        "Upselling"
+      ],
+      "address": {
+        "street": "456 Mystery Ln",
+        "city": "River Heights",
+        "state": "IL",
+        "zipCode": "60001"
+      }
+    },
+    {
+      "id": "6134",
+      "firstName": "Oscar",
+      "lastName": "Martinez",
+      "email": "oscar.m@company.com",
+      "phone": "1324679979",
+      "departmentId": "5",
+      "position": "Accountant",
+      "status": "active",
+      "salary": 88000,
+      "hireDate": "2020-01-20",
+      "skills": [
+        "Excel",
+        "Taxation"
+      ],
+      "address": {
+        "street": "789 Ledger Rd",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94110"
+      }
+    },
+    {
+      "id": "6135",
+      "firstName": "Pam",
+      "lastName": "Beesly",
+      "email": "pam.b@company.com",
+      "phone": "1324679980",
+      "departmentId": "8",
+      "position": "Customer Success",
+      "status": "active",
+      "salary": 65000,
+      "hireDate": "2021-04-12",
+      "skills": [
+        "Communication",
+        "Zendesk"
+      ],
+      "address": {
+        "street": "321 Art Way",
+        "city": "Oakland",
+        "state": "CA",
+        "zipCode": "94611"
+      }
+    },
+    {
+      "id": "6136",
+      "firstName": "Quinn",
+      "lastName": "Fabray",
+      "email": "quinn.f@company.com",
+      "phone": "1324679981",
+      "departmentId": "6",
+      "position": "UI Designer",
+      "status": "active",
+      "salary": 92000,
+      "hireDate": "2022-02-14",
+      "skills": [
+        "Figma",
+        "Sketch"
+      ],
+      "address": {
+        "street": "654 Design Ct",
+        "city": "San Jose",
+        "state": "CA",
+        "zipCode": "95125"
+      }
+    },
+    {
+      "id": "6137",
+      "firstName": "Riley",
+      "lastName": "Reid",
+      "email": "riley.r@company.com",
+      "phone": "1324679982",
+      "departmentId": "6",
+      "position": "UX Researcher",
+      "status": "under-review",
+      "salary": 98000,
+      "hireDate": "2022-07-01",
+      "skills": [
+        "User Testing",
+        "Personas"
+      ],
+      "address": {
+        "street": "987 Survey St",
+        "city": "Berkeley",
+        "state": "CA",
+        "zipCode": "94709"
+      }
+    },
+    {
+      "id": "6138",
+      "firstName": "Steven",
+      "lastName": "Strange",
+      "email": "steve.s@company.com",
+      "phone": "1324679983",
+      "departmentId": "7",
+      "position": "Legal Counsel",
+      "status": "active",
+      "salary": 160000,
+      "hireDate": "2022-04-01",
+      "skills": [
+        "Contract Law",
+        "IP"
+      ],
+      "address": {
+        "street": "177A Bleecker St",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10012"
+      }
+    },
+    {
+      "id": "6139",
+      "firstName": "Tony",
+      "lastName": "Stark",
+      "email": "tony.s@company.com",
+      "phone": "1324679984",
+      "departmentId": "1",
+      "position": "Lead Engineer",
+      "status": "active",
+      "salary": 250000,
+      "hireDate": "2020-01-01",
+      "skills": [
+        "Hardware",
+        "AI"
+      ],
+      "address": {
+        "street": "10880 Malibu Pt",
+        "city": "Malibu",
+        "state": "CA",
+        "zipCode": "90265"
+      }
+    },
+    {
+      "id": "6140",
+      "firstName": "Ursula",
+      "lastName": "Corbero",
+      "email": "ursula.c@company.com",
+      "phone": "1324679985",
+      "departmentId": "4",
+      "position": "Sales Lead",
+      "status": "active",
+      "salary": 110000,
+      "hireDate": "2021-09-15",
+      "skills": [
+        "Closing",
+        "Networking"
+      ],
+      "address": {
+        "street": "444 Spain Way",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94103"
+      }
+    },
+    {
+      "id": "6141",
+      "firstName": "Victor",
+      "lastName": "Von Doom",
+      "email": "victor.v@company.com",
+      "phone": "1324679986",
+      "departmentId": "5",
+      "position": "Financial Analyst",
+      "status": "on-leave",
+      "salary": 95000,
+      "hireDate": "2021-12-01",
+      "skills": [
+        "Forecasting",
+        "SAP"
+      ],
+      "address": {
+        "street": "1 Latveria Pl",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94111"
+      }
+    },
+    {
+      "id": "6143",
+      "firstName": "Xavier",
+      "lastName": "Charles",
+      "email": "professor.x@company.com",
+      "phone": "1324679988",
+      "departmentId": "2",
+      "position": "Talent Director",
+      "status": "active",
+      "salary": 140000,
+      "hireDate": "2019-01-10",
+      "skills": [
+        "Mentoring",
+        "Psychology"
+      ],
+      "address": {
+        "street": "1407 Graymalkin Ln",
+        "city": "Salem",
+        "state": "NY",
+        "zipCode": "10560"
+      }
+    },
+    {
+      "id": "6144",
+      "firstName": "Yara",
+      "lastName": "Shahidi",
+      "email": "yara.s@company.com",
+      "phone": "1324679989",
+      "departmentId": "3",
+      "position": "Brand Manager",
+      "status": "active",
+      "salary": 105000,
+      "hireDate": "2022-01-15",
+      "skills": [
+        "Publicity",
+        "PR"
+      ],
+      "address": {
+        "street": "888 Fame Dr",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zipCode": "90001"
+      }
+    },
+    {
+      "id": "6145",
+      "firstName": "Zane",
+      "lastName": "Grey",
+      "email": "zane.g@company.com",
+      "phone": "1324679990",
+      "departmentId": "5",
+      "position": "Finance Manager",
+      "status": "active",
+      "salary": 125000,
+      "hireDate": "2020-04-10",
+      "skills": [
+        "Auditing",
+        "Compliance"
+      ],
+      "address": {
+        "street": "999 Gold St",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94108"
+      }
+    },
+    {
+      "id": "6146",
+      "firstName": "Arthur",
+      "lastName": "Morgan",
+      "email": "arthur.m@company.com",
+      "phone": "1324679991",
+      "departmentId": "4",
+      "position": "Sales Rep",
+      "status": "under-review",
+      "salary": 72000,
+      "hireDate": "2023-03-01",
+      "skills": [
+        "Outbound Calls",
+        "Persistence"
+      ],
+      "address": {
+        "street": "101 Wild West",
+        "city": "San Jose",
+        "state": "CA",
+        "zipCode": "95110"
+      }
+    },
+    {
+      "id": "6147",
+      "firstName": "Bruce",
+      "lastName": "Wayne",
+      "email": "bruce.w@company.com",
+      "phone": "1324679992",
+      "departmentId": "7",
+      "position": "Head of Legal",
+      "status": "active",
+      "salary": 200000,
+      "hireDate": "2020-01-01",
+      "skills": [
+        "Investigation",
+        "Corporate Law"
+      ],
+      "address": {
+        "street": "1007 Mountain Dr",
+        "city": "Gotham",
+        "state": "NJ",
+        "zipCode": "07001"
+      }
+    },
+    {
+      "id": "877",
+      "firstName": "Mihir",
+      "lastName": "Patel",
+      "email": "mihir@gamil.com",
+      "phone": "7984373620",
+      "departmentId": "7558",
+      "position": "Senior Software Engineer",
+      "status": "under-review",
+      "salary": "120000",
+      "hireDate": "2026-01-29",
+      "skills": [
+        "React",
+        "Java",
+        "Python"
+      ],
+      "address": {
+        "street": "654 Elm St",
+        "city": "Berkeley",
+        "state": "CA",
+        "zipCode": "94704"
+      }
+    }
+  ]
+}

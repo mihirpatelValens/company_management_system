@@ -1,0 +1,727 @@
+{
+  "departments": [
+    {
+      "id": "1",
+      "name": "Engineering",
+      "description": "Software development team",
+      "location": "Building A, Floor 3",
+      "budget": 500000,
+      "establishedDate": "2020-01-15",
+      "managerId": "103",
+      "totalEmployees": 4,
+      "status": "inActive"
+    },
+    {
+      "id": "2",
+      "name": "Human Resources",
+      "description": "Employee management and hiring",
+      "location": "Building B, Floor 1",
+      "budget": 200000,
+      "establishedDate": "2019-06-10",
+      "managerId": "105",
+      "totalEmployees": 2,
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Marketing",
+      "description": "Marketing and brand promotion",
+      "location": "Building C, Floor 2",
+      "budget": 300000,
+      "establishedDate": "2018-09-20",
+      "managerId": "108",
+      "totalEmployees": 2,
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "name": "Sales",
+      "description": "Sales and customer acquisition",
+      "location": "Building D, Floor 4",
+      "budget": 400000,
+      "establishedDate": "2017-04-05",
+      "managerId": "110",
+      "totalEmployees": 1,
+      "status": "under-review"
+    },
+    {
+      "id": "5",
+      "name": "Finance",
+      "description": "Financial planning and budgeting",
+      "location": "Building E, Floor 2",
+      "budget": 350000,
+      "establishedDate": "2016-11-12",
+      "managerId": "107",
+      "totalEmployees": 1,
+      "status": "active"
+    },
+    {
+      "id": "7",
+      "name": "Mediacal",
+      "description": "Software development team",
+      "location": "Building A, Floor 3",
+      "budget": 500000,
+      "establishedDate": "2020-01-15",
+      "managerId": "101",
+      "totalEmployees": 4,
+      "status": "active"
+    },
+    {
+      "id": "189",
+      "name": "Doctor",
+      "description": "This Department for Doctors",
+      "location": "Ahmedabad",
+      "budget": "350000",
+      "establishedDate": "2025-12-31",
+      "managerId": "103",
+      "totalEmployees": 3,
+      "status": "underReview"
+    }
+  ],
+  "employees": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@company.com",
+      "phone": "1324679963",
+      "departmentId": "1",
+      "position": "Senior Software Engineer",
+      "status": "active",
+      "salary": 120000,
+      "hireDate": "2021-03-15",
+      "skills": [
+        "React",
+        "Node.js",
+        "TypeScript",
+        "AWS"
+      ],
+      "address": {
+        "street": "123 Tech Street",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94107"
+      },
+      "id": "6118"
+    },
+    {
+      "id": "5375",
+      "firstName": "Alice",
+      "lastName": "Smith",
+      "email": "alice.smith@company.com",
+      "phone": "1324678985",
+      "departmentId": "1",
+      "position": "Frontend Developer",
+      "status": "active",
+      "salary": "950000",
+      "hireDate": "2022-01-10",
+      "skills": [
+        "React",
+        "CSS",
+        "Framer Motion"
+      ],
+      "address": {
+        "street": "45 UI Lane",
+        "city": "San Jose",
+        "state": "CA",
+        "zipCode": "95112"
+      }
+    },
+    {
+      "id": "103",
+      "firstName": "Bob",
+      "lastName": "Johnson",
+      "email": "bob.johnson@company.com",
+      "phone": "6019521325",
+      "departmentId": "1",
+      "position": "Backend Developer",
+      "status": "active",
+      "salary": "120000",
+      "hireDate": "2020-09-18",
+      "skills": [
+        "Node.js",
+        "Docker",
+        "Express js",
+        "Java"
+      ],
+      "address": {
+        "street": "88 Server Road",
+        "city": "Oakland",
+        "state": "CA",
+        "zipCode": "94607"
+      }
+    },
+    {
+      "id": "104",
+      "firstName": "Emma",
+      "lastName": "Williams",
+      "email": "emma.williams@company.com",
+      "phone": "+1-234-567-8904",
+      "departmentId": "1",
+      "position": "QA Engineer",
+      "salary": 85000,
+      "hireDate": "2021-11-22",
+      "status": "active",
+      "skills": [
+        "Jest",
+        "Cypress",
+        "Manual Testing"
+      ],
+      "address": {
+        "street": "12 Test Blvd",
+        "city": "Fremont",
+        "state": "CA",
+        "zipCode": "94536"
+      }
+    },
+    {
+      "id": "105",
+      "firstName": "Sophia",
+      "lastName": "Brown",
+      "email": "sophia.brown@company.com",
+      "phone": "+1-234-567-8905",
+      "departmentId": "2",
+      "position": "HR Manager",
+      "salary": 90000,
+      "hireDate": "2019-05-12",
+      "status": "active",
+      "skills": [
+        "Recruitment",
+        "Payroll",
+        "Communication"
+      ],
+      "address": {
+        "street": "10 People St",
+        "city": "San Mateo",
+        "state": "CA",
+        "zipCode": "94401"
+      }
+    },
+    {
+      "id": "106",
+      "firstName": "Liam",
+      "lastName": "Davis",
+      "email": "liam.davis@company.com",
+      "phone": "+1-234-567-8906",
+      "departmentId": "2",
+      "position": "HR Executive",
+      "salary": 65000,
+      "hireDate": "2022-08-01",
+      "status": "active",
+      "skills": [
+        "Onboarding",
+        "Employee Relations"
+      ],
+      "address": {
+        "street": "22 Office Park",
+        "city": "Redwood City",
+        "state": "CA",
+        "zipCode": "94061"
+      }
+    },
+    {
+      "id": "107",
+      "firstName": "Olivia",
+      "lastName": "Martinez",
+      "email": "olivia.martinez@company.com",
+      "phone": "+1-234-567-8907",
+      "departmentId": "5",
+      "position": "Finance Manager",
+      "salary": 110000,
+      "hireDate": "2018-04-16",
+      "status": "active",
+      "skills": [
+        "Budgeting",
+        "Accounting",
+        "Forecasting"
+      ],
+      "address": {
+        "street": "77 Finance Ave",
+        "city": "Palo Alto",
+        "state": "CA",
+        "zipCode": "94301"
+      }
+    },
+    {
+      "id": "108",
+      "firstName": "Noah",
+      "lastName": "Wilson",
+      "email": "noah.wilson@company.com",
+      "phone": "+1-234-567-8908",
+      "departmentId": "3",
+      "position": "Marketing Manager",
+      "salary": 95000,
+      "hireDate": "2019-07-30",
+      "status": "active",
+      "skills": [
+        "SEO",
+        "Content Marketing",
+        "Brand Strategy"
+      ],
+      "address": {
+        "street": "19 Market Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zipCode": "94040"
+      }
+    },
+    {
+      "id": "109",
+      "firstName": "Ava",
+      "lastName": "Taylor",
+      "email": "ava.taylor@company.com",
+      "phone": "+1-234-567-8909",
+      "departmentId": "3",
+      "position": "Content Specialist",
+      "salary": 70000,
+      "hireDate": "2021-02-14",
+      "status": "active",
+      "skills": [
+        "Copywriting",
+        "Social Media"
+      ],
+      "address": {
+        "street": "55 Content Way",
+        "city": "Sunnyvale",
+        "state": "CA",
+        "zipCode": "94085"
+      }
+    },
+    {
+      "id": "110",
+      "firstName": "James",
+      "lastName": "Anderson",
+      "email": "james.anderson@company.com",
+      "phone": "+1-234-567-8910",
+      "departmentId": "4",
+      "position": "Sales Director",
+      "salary": 130000,
+      "hireDate": "2017-10-05",
+      "status": "active",
+      "skills": [
+        "Negotiation",
+        "CRM",
+        "Leadership"
+      ],
+      "address": {
+        "street": "99 Sales Plaza",
+        "city": "San Carlos",
+        "state": "CA",
+        "zipCode": "94070"
+      }
+    },
+    {
+      "id": "150",
+      "status": "active",
+      "address": {
+        "street": "1600 Fake Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zipCode": "94043"
+      },
+      "firstName": "Jon",
+      "lastName": "Doe",
+      "email": "test@example.us",
+      "phone": "6019521325",
+      "departmentId": "1",
+      "position": "123432",
+      "salary": "1234",
+      "date": "2026-01-09",
+      "skills": [
+        "Java",
+        "React"
+      ]
+    },
+    {
+      "status": "active",
+      "address": {
+        "street": " Sardar Chowk",
+        "city": "Ahmedabad",
+        "state": "GUJARAT",
+        "zipCode": "382345"
+      },
+      "firstName": "Arjun",
+      "lastName": "Bhaliya",
+      "email": "hellowBhaliya@gamil.com",
+      "phone": "1234568633",
+      "departmentId": "3",
+      "position": "Developer",
+      "salary": "123454",
+      "date": "2026-01-21",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "287"
+    },
+    {
+      "id": "9596",
+      "firstName": "Mihir",
+      "lastName": "Patel",
+      "email": "mihirpatel4529@gmail.com",
+      "phone": "9825397248",
+      "departmentId": "3",
+      "position": "Software developer",
+      "status": "active",
+      "salary": "4565626",
+      "hireDate": "2026-01-13",
+      "skills": [
+        "Java",
+        "React",
+        "Css",
+        "HTML",
+        "Marketing"
+      ],
+      "address": {
+        "street": "Ahmedabad",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "zipCode": "382345"
+      }
+    },
+    {
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "1600 Fake Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zipCode": "94043"
+      },
+      "firstName": "Jon",
+      "lastName": "Doe",
+      "email": "test@example.us",
+      "phone": "6019521325",
+      "position": "qewwe",
+      "salary": "1234",
+      "date": "2026-01-15",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "3201"
+    },
+    {
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "C. Falsa 445",
+        "city": "Ciudad de México",
+        "state": "Distrito Federal",
+        "zipCode": "11001"
+      },
+      "firstName": "Juan Francisco",
+      "lastName": "García Flores",
+      "email": "ejemplo@ejemplo.mx",
+      "phone": "5553428400",
+      "position": "Developer",
+      "salary": "4565626",
+      "date": "2026-01-20",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "8744"
+    },
+    {
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "Ahmedabad",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "zipCode": "382345"
+      },
+      "firstName": "Mihir",
+      "lastName": "Patel",
+      "email": "mihirpatel4529@gmail.com",
+      "phone": "0982539724",
+      "position": "qewwe",
+      "salary": "1234",
+      "date": "2026-01-15",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "2845"
+    },
+    {
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "Rua Inexistente, 2000",
+        "city": "Belo Horizonte",
+        "state": "MG",
+        "zipCode": "30260-080"
+      },
+      "firstName": "João",
+      "lastName": "Souza Silva",
+      "email": "teste@exemplo.us",
+      "phone": "3121286800",
+      "position": "123",
+      "salary": "1232",
+      "date": "2026-01-15",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "9628"
+    },
+    {
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "1600 Fake Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zipCode": "94043"
+      },
+      "firstName": "Jon",
+      "lastName": "Doe",
+      "email": "test@example.us",
+      "phone": "6019521325",
+      "position": "Developer",
+      "salary": "4565626",
+      "date": "2026-01-16",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "3685"
+    },
+    {
+      "status": "underReview",
+      "departmentId": "2",
+      "address": {
+        "street": "Ahmedabad",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "zipCode": "382345"
+      },
+      "firstName": "Arjun ",
+      "lastName": "Bjaliya",
+      "email": "axf@gmail.com",
+      "phone": "1234565433",
+      "position": "Full Stack",
+      "salary": "234543",
+      "date": "2026-01-26",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "4773"
+    },
+    {
+      "id": "1733",
+      "firstName": "João",
+      "lastName": "Souza Silva",
+      "email": "teste@exemplo.us",
+      "phone": "3121286800",
+      "departmentId": "15",
+      "position": "qqw",
+      "status": "active",
+      "salary": "4565626",
+      "hireDate": "2026-01-22",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "address": {
+        "street": "Rua Inexistente, 2000",
+        "city": "Belo Horizonte",
+        "state": "MG",
+        "zipCode": "30260-080"
+      }
+    },
+    {
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "Rua Inexistente, 2000",
+        "city": "Belo Horizonte",
+        "state": "MG",
+        "zipCode": "30260-080"
+      },
+      "firstName": "João",
+      "lastName": "Souza Silva",
+      "email": "teste@exemplo.us",
+      "phone": "3121286800",
+      "position": "fad",
+      "salary": "4565626",
+      "date": "2026-01-15",
+      "skills": [
+        "Java",
+        "React"
+      ],
+      "id": "2065"
+    },
+    {
+      "skills": [
+        "Html",
+        "Java",
+        "CSS"
+      ],
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "1600 Fake Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zipCode": "94043"
+      },
+      "firstName": "Developer xYZ",
+      "lastName": "Doe",
+      "email": "test@example.us",
+      "phone": "6019521325",
+      "position": "Developer",
+      "salary": "4565626",
+      "date": "2026-01-10",
+      "id": "3308"
+    },
+    {
+      "skills": [],
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "1600 Fake Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zipCode": "94043"
+      },
+      "firstName": "Developer abc",
+      "lastName": "Doe",
+      "email": "test@example.us",
+      "phone": "6019521325",
+      "position": "Manager",
+      "salary": "1234",
+      "date": "2026-01-09",
+      "id": "9875"
+    },
+    {
+      "skills": [],
+      "status": "active",
+      "departmentId": "1",
+      "address": {
+        "street": "Rua Inexistente, 2000",
+        "city": "Belo Horizonte",
+        "state": "MG",
+        "zipCode": "30260-080"
+      },
+      "firstName": "João",
+      "lastName": "Souza Silva",
+      "email": "teste@exemplo.us",
+      "phone": "3121286800",
+      "position": "geds",
+      "salary": "4565626",
+      "date": "2026-01-05",
+      "id": "9034"
+    },
+    {
+      "firstName": "Jon",
+      "lastName": "Doe",
+      "email": "test@example.us",
+      "phone": "6019521325",
+      "departmentId": "1",
+      "position": "Developer",
+      "status": "active",
+      "salary": "4565626",
+      "hireDate": "2026-01-07",
+      "skills": [
+        "React"
+      ],
+      "address": {
+        "street": "1600 Fake Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zipCode": "94043"
+      },
+      "id": "558"
+    },
+    {
+      "firstName": "Mihir",
+      "lastName": "Patel",
+      "email": "test@example.us",
+      "phone": "0982539724",
+      "departmentId": "1",
+      "position": "Developer",
+      "status": "under-review",
+      "salary": "120000",
+      "hireDate": "2026-01-13",
+      "skills": [
+        "React",
+        "Java"
+      ],
+      "address": {
+        "street": "Ahmedabad",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "zipCode": "382345"
+      },
+      "id": "9050"
+    },
+    {
+      "firstName": "João",
+      "lastName": "Souza Silva",
+      "email": "teste@exemplo.us",
+      "phone": "3121286800",
+      "departmentId": "1",
+      "position": "qewwe",
+      "status": "active",
+      "salary": "4565626",
+      "hireDate": "2026-02-05",
+      "skills": [
+        "React"
+      ],
+      "address": {
+        "street": "Rua Inexistente, 2000",
+        "city": "Belo Horizonte",
+        "state": "MG",
+        "zipCode": "30260-080"
+      },
+      "id": "5256"
+    },
+    {
+      "id": "1774",
+      "firstName": "Hello ",
+      "lastName": "World",
+      "email": "world@gmail.com",
+      "phone": "7985665132",
+      "departmentId": "1999",
+      "position": "Anginiar ",
+      "status": "under-review",
+      "salary": "4565626",
+      "hireDate": "2026-01-30",
+      "skills": [
+        "React",
+        "Java"
+      ],
+      "address": {
+        "street": "D-12, Rangasagar Tenament , Sardar Chowk , Krishnanagar",
+        "city": "Ahmedabad",
+        "state": "GUJARAT",
+        "zipCode": "382345"
+      }
+    },
+    {
+      "id": "3386",
+      "firstName": "Janki",
+      "lastName": "Patel",
+      "email": "jak@gamil.com",
+      "phone": "8152520232",
+      "departmentId": "189",
+      "position": "Developer",
+      "status": "active",
+      "salary": "12344",
+      "hireDate": "2026-01-27",
+      "skills": [
+        "React",
+        "Therapy"
+      ],
+      "address": {
+        "street": "Ahmedabad",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "zipCode": "382345"
+      }
+    }
+  ]
+}
